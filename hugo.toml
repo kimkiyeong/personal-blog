@@ -1,0 +1,27 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'Kiyeong Kim | Tech & Travel'
+theme = 'PaperMod'
+
+[params]
+    defaultTheme = 'auto'
+    showCodeCopyButtons = true
+    displayFullContent = false
+    ShowReadingTime = true
+    ShowShareButtons = true
+    ShowToc = true
+
+[[menu.main]]
+    name = 'Posts'
+    url = '/posts'
+    weight = 10
+
+[[menu.main]]
+    name = 'Travel'
+    url = '/categories/travel'
+    weight = 20
+
+[[menu.main]]
+    name = 'Tags'
+    url = '/tags'
+    weight = 30
